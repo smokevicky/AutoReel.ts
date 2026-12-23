@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ai-gone-wild",
+    "enabled": true,
+    "channelName": "AI gone Wild",
+    "channelHandle": "@ai_gone_wild_1995",
+    "channelId": "UC6DEXPsF2wDGRMDeMDIsidg",
+    "videoDir": "/home/ubuntu/videos/comicsverseai",
+    "refreshTokenEnvKey": "YOUTUBE_REFRESH_TOKEN",
+    "targetAudience": "under_20 (teens, school & college students)",
+    "nicheDescription": "AI character fusions, superhero mashups, anime/Bollywood/pop-culture crossovers, and epic transformations",
+    "microNicheKeywords": [
+      "marvel",
+      "dc",
+      "dc comics",
+      "avengers",
+      "superhero",
+      "superheroes",
+      "supervillain",
+      "iron man",
+      "spider-man",
+      "spiderman",
+      "batman",
+      "superman",
+      "thor",
+      "hulk",
+      "deadpool",
+      "venom",
+      "wolverine",
+      "joker",
+      "thanos",
+      "captain america",
+      "black panther",
+      "flash"
+    ],
+    "requiredHashtags": ["#shorts", "#aigonewild"],
+    "slotsByDay": {
+      "monday": ["16:30", "21:00"],
+      "tuesday": ["16:30", "21:00"],
+      "wednesday": ["16:30", "21:00"],
+      "thursday": ["16:30", "21:00"],
+      "friday": ["16:30", "21:00"],
+      "saturday": ["11:30", "21:00"],
+      "sunday": ["11:30", "21:00"]
+    }
+  }
+]

@@ -7,7 +7,13 @@
     "fetch-trends": "tsx scripts/1-fetch-trends.ts",
     "generate-hook": "tsx scripts/2-generate-hook.ts",
     "auto-reel": "tsx scripts/3-post-reel.ts",
-    "render": "tsx scripts/3-post-reel.ts"
+    "render": "tsx scripts/3-post-reel.ts",
+    "yt:auto": "tsx scripts/youtube/run-yt-agent.ts",
+    "yt:dry-run": "tsx scripts/youtube/run-yt-agent.ts --dry-run",
+    "yt:auth": "tsx scripts/youtube/auth-helper.ts",
+    "yt:optimize": "tsx scripts/youtube/optimize-titles.ts",
+    "yt:audit": "tsx scripts/youtube/ai-growth-auditor.ts",
+    "yt:catalog": "tsx scripts/youtube/catalog-videos.ts"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
@@ -15,6 +21,7 @@
     "@remotion/google-fonts": "^4.0.140",
     "@remotion/renderer": "^4.0.140",
     "dotenv": "^16.4.5",
+    "googleapis": "^178.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "remotion": "^4.0.140"
